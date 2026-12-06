@@ -81,7 +81,21 @@ GALAXY2.0.1:
 
 #### Other branches:
 
+dependabot/npm_and_yarn/handlebars-4.7.10: 
+[openapi swagger-ui](swagger-ui?url=../preview/dependabot/npm_and_yarn/handlebars-4.7.10/openapi.yaml)
+[ReDoc](preview/dependabot/npm_and_yarn/handlebars-4.7.10/docs/index.html)
+
+dependabot/npm_and_yarn/pbkdf2-3.1.7: 
+[openapi swagger-ui](swagger-ui?url=../preview/dependabot/npm_and_yarn/pbkdf2-3.1.7/openapi.yaml)
+[ReDoc](preview/dependabot/npm_and_yarn/pbkdf2-3.1.7/docs/index.html)
+
+dependabot/npm_and_yarn/ws-7.5.14: 
+[openapi swagger-ui](swagger-ui?url=../preview/dependabot/npm_and_yarn/ws-7.5.14/openapi.yaml)
+[ReDoc](preview/dependabot/npm_and_yarn/ws-7.5.14/docs/index.html)
+
 feature/fix_build_issues: 
+
+feature/version_fix: 
 
 feature/version_pagination: 
 [openapi swagger-ui](swagger-ui?url=../preview/feature/version_pagination/openapi.yaml)
