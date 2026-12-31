@@ -95,6 +95,10 @@ dependabot/npm_and_yarn/http-cache-semantics-4.3.0:
 
 dependabot/npm_and_yarn/multi-5db8ae2108: 
 
+dependabot/npm_and_yarn/multi-b5454eaada: 
+[openapi swagger-ui](swagger-ui?url=../preview/dependabot/npm_and_yarn/multi-b5454eaada/openapi.yaml)
+[ReDoc](preview/dependabot/npm_and_yarn/multi-b5454eaada/docs/index.html)
+
 dependabot/npm_and_yarn/multi-e25e609851: 
 
 dependabot/npm_and_yarn/multi-f533c553b6: 
